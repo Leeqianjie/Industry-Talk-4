@@ -14,6 +14,11 @@
 🏢 **Organisation:** Bintara Solutions Sdn. Bhd.  
 💼 **Position:** Managing Director
 
+<p align="center">
+  <img src="images/picture5.png" width="500" alt="Industry Talk Photo">
+</p>
+
+
 </div>
 
 ---
